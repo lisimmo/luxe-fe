@@ -26,9 +26,7 @@ const onClick = (event: Event) => {
 </script>
 
 
-<style scoped>
-@reference "tailwindcss";
-
+<style scoped lang="scss">
 .btn {
   @apply px-4 py-2 rounded-md text-sm font-medium cursor-pointer;
 
@@ -37,7 +35,7 @@ const onClick = (event: Event) => {
   }
 
   &.filled {
-    @apply bg-[var(--color-pink-600)] text-white hover:bg-[var(--color-pink-700)];
+    @apply bg-pink-600 text-white hover:bg-pink-700;
   }
 
   &.disabled {

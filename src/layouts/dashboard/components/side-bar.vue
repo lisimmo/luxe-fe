@@ -68,8 +68,7 @@ const navigation = [
 </script>
 
 
-<style scoped>
-@reference "tailwindcss";
+<style scoped lang="scss">
 
 .sidebar {
   @apply fixed pt-20 top-0 bottom-0 left-0 z-30 w-64 transform bg-white border-r border-gray-200 overflow-y-auto;

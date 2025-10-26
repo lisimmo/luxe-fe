@@ -57,21 +57,22 @@ label {
 }
 
 textarea {
-  width: 100%;
-  padding: 10px;
-  font-size: 16px;
-  border-radius: 4px;
-  box-sizing: border-box;
+  @apply w-full p-2.5 text-gray-500 border border-gray-300 rounded-md outline-none;
+
   &::placeholder {
-    color: var(--color-gray-400);
+    @apply text-gray-400;
   }
 
   &:focus-visible{
-    outline: 1px solid var(--color-pink-700);
+    @apply border-pink-700;
   }
 
   &:disabled{
-    @apply bg-disabled_input_bg text-disabled_input_text;
+    @apply cursor-not-allowed border-gray-400 bg-gray-100 text-gray-500;
+  }
+
+  &:readonly{
+    @apply cursor-not-allowed border-gray-400 bg-gray-100 text-gray-500;
   }
 }
 </style>

@@ -8,8 +8,7 @@
   </div>
 </template>
 
-<style scoped>
-@reference "tailwindcss";
+<style scoped lang="scss">
 
 .k-pill {
   @apply rounded-full px-2 py-1 text-xs font-medium;

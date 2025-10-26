@@ -41,9 +41,7 @@ const handleEditUser = () => {
 </script>
 
 
-<style scoped>
-@reference "tailwindcss";
-
+<style scoped lang="scss">
 .pill {
 
   &.admin {
