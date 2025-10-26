@@ -47,7 +47,7 @@
       </div>
     </div>
     <template #footer>
-      <div class="flex gap-2">
+      <div class="flex gap-2 justify-end">
         <custom-button class="outlined" @click="emit('update:isOpen', false)">Cancel</custom-button>
         <custom-button class="filled" @click="save">Save</custom-button>
       </div>

@@ -28,7 +28,7 @@ const onClick = (event: Event) => {
 
 <style scoped lang="scss">
 .btn {
-  @apply px-4 py-2 rounded-md text-sm font-medium cursor-pointer;
+  @apply relative px-4 py-2 rounded-md text-sm font-medium cursor-pointer;
 
   &.outlined {
     @apply border border-gray-300 text-gray-700 hover:bg-gray-50;
@@ -43,25 +43,7 @@ const onClick = (event: Event) => {
   }
 
   &.loading {
-    @apply cursor-not-allowed;
-  }
-
-  &.loading:after {
-    content: '';
-    @apply absolute inset-0 bg-gray-200 rounded-md;
-    animation: pulse 1.5s ease-in-out infinite;
-  }
-
-  @keyframes pulse {
-    0% {
-      scale: 100;
-    }
-    50% {
-      scale: 110;
-    }
-    100% {
-      scale: 100;
-    }
+    @apply cursor-not-allowed opacity-50;
   }
 }
 </style>
