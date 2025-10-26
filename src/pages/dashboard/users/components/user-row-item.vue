@@ -1,7 +1,7 @@
 <template>
   <div class="px-4 py-4 sm:px-6">
     <div class="flex items-center justify-between">
-      <div class="flex items-center">
+      <div class="flex items-center flex-1">
         <UserAvatar :initial="user.initial"/>
         <div class="ml-4">
           <div class="text-sm font-medium text-gray-900">{{ user.fullName }}</div>
@@ -12,7 +12,7 @@
       <div class="ml-2 flex-shrink-0 flex">
         <pill class="pill" :class="user.role">{{ user.role }}</pill>
       </div>
-      <div class="ml-4 flex-shrink-0">
+      <div class="ml-3 flex-shrink-0">
         <custom-button @click="handleEditUser">Edit</custom-button>
       </div>
     </div>
