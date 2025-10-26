@@ -27,7 +27,8 @@ import Pill from "@/components/shared/Pill.vue";
 import {User} from "@/models/User.ts";
 import UserAvatar from "@pages/dashboard/users/components/UserAvatar.vue";
 import PencilIcon from "vue-material-design-icons/Pencil.vue";
-import {useMq} from "vue3-mq";
+// @ts-ignore
+import { useMq  } from "vue3-mq";
 
 
 
@@ -39,6 +40,9 @@ const props = defineProps<Props>();
 
 const emit = defineEmits(['edit']);
 const mq = useMq();
+
+
+
 
 const handleEditUser = () => {
   emit('edit', props.user);

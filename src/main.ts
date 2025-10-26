@@ -3,6 +3,7 @@ import { createApp } from 'vue'
 import { createPinia } from 'pinia'
 import piniaPluginPersistedstate from 'pinia-plugin-persistedstate';
 import { createHead } from '@vueuse/head'
+// @ts-ignore
 import {MqResponsive, Vue3Mq} from "vue3-mq";
 import Toast, {POSITION} from "vue-toastification";
 import './style.css'
