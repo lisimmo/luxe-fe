@@ -13,7 +13,8 @@
         <pill class="pill" :class="user.role">{{ user.role }}</pill>
       </div>
       <div class="ml-3 flex-shrink-0">
-        <custom-button @click="handleEditUser">Edit</custom-button>
+        <custom-button v-if="!mq.mobile" @click="handleEditUser">Edit</custom-button>
+        <PencilIcon v-if="mq.mobile" @click="handleEditUser"  class="w-5 h-5 text-gray-400" />
       </div>
     </div>
   </div>
@@ -25,6 +26,10 @@ import CustomButton from "@/components/forms/CustomButton.vue";
 import Pill from "@/components/shared/Pill.vue";
 import {User} from "@/models/User.ts";
 import UserAvatar from "@pages/dashboard/users/components/UserAvatar.vue";
+import PencilIcon from "vue-material-design-icons/Pencil.vue";
+import {useMq} from "vue3-mq";
+
+
 
 interface Props {
   user: User
@@ -33,6 +38,7 @@ interface Props {
 const props = defineProps<Props>();
 
 const emit = defineEmits(['edit']);
+const mq = useMq();
 
 const handleEditUser = () => {
   emit('edit', props.user);

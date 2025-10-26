@@ -3,6 +3,7 @@ import { createApp } from 'vue'
 import { createPinia } from 'pinia'
 import piniaPluginPersistedstate from 'pinia-plugin-persistedstate';
 import { createHead } from '@vueuse/head'
+import {MqResponsive, Vue3Mq} from "vue3-mq";
 import Toast, {POSITION} from "vue-toastification";
 import './style.css'
 import "vue-toastification/dist/index.css";
@@ -15,6 +16,16 @@ pinia.use(piniaPluginPersistedstate)
 const head = createHead();
 
 ApiClient.initialize();
+
+app.use(Vue3Mq, {
+    breakpoints: {
+        mobile: 0,
+        tablet: 481,
+        laptop: 769,
+        desktop: 1025
+    }
+});
+app.component('mq-responsive', MqResponsive);
 
 // Check if the device is mobile
 const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);

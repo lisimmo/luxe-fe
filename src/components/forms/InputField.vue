@@ -76,11 +76,11 @@ input {
   }
 
   &:disabled{
-    @apply cursor-not-allowed border-gray-400 bg-gray-100 text-gray-500;
+    @apply cursor-not-allowed bg-gray-100 text-gray-500;
   }
 
   &:readonly{
-    @apply cursor-not-allowed border-gray-400 bg-gray-100 text-gray-500;
+    @apply cursor-not-allowed  bg-gray-100 text-gray-500;
   }
 }
 </style>
