@@ -57,6 +57,7 @@
 <script setup lang="ts">
 
 import DropDownWrapper from "@/components/shared/DropDownWrapper.vue";
+import {useAuthStore} from "@/store/authStore.ts";
 import {ref} from "vue";
 import LockIcon from "vue-material-design-icons/Lock.vue";
 import {useRouter} from "vue-router";
@@ -69,10 +70,11 @@ defineProps<Props>();
 const emit = defineEmits(['update:isSidebarOpen'])
 const router = useRouter();
 const isProfileOpen = ref(false);
+const authStore = useAuthStore();
 
 const logout = () => {
   // Add your logout logic here
-  console.log('Logging out...');
+  authStore.logout();
   router.push('/login');
 };
 </script>

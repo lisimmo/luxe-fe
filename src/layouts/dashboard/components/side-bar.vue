@@ -39,11 +39,6 @@
 
 import {ref} from "vue";
 import UsersIcon from "vue-material-design-icons/Account.vue";
-import ChartBarIcon from "vue-material-design-icons/ChartBar.vue";
-import CogIcon from "vue-material-design-icons/Cog.vue";
-import GiftIcon from "vue-material-design-icons/Gift.vue";
-import HomeIcon from "vue-material-design-icons/Home.vue";
-import ShoppingBagIcon from "vue-material-design-icons/Shopping.vue";
 
 interface Props {
   isSidebarOpen: boolean;
@@ -54,12 +49,12 @@ const emit = defineEmits(['update:isSidebarOpen'])
 const sidebar = ref(null);
 
 const navigation = [
-  {name: 'Dashboard', href: '/', icon: HomeIcon},
+  // {name: 'Dashboard', href: '/', icon: HomeIcon},
   {name: 'Users', href: '/users', icon: UsersIcon},
-  {name: 'Loyalty', href: '/loyalty', icon: GiftIcon},
-  {name: 'Products', href: '/products', icon: ShoppingBagIcon},
-  {name: 'Analytics', href: '/analytics', icon: ChartBarIcon},
-  {name: 'Settings', href: '/settings', icon: CogIcon},
+  // {name: 'Loyalty', href: '/loyalty', icon: GiftIcon},
+  // {name: 'Products', href: '/products', icon: ShoppingBagIcon},
+  // {name: 'Analytics', href: '/analytics', icon: ChartBarIcon},
+  // {name: 'Settings', href: '/settings', icon: CogIcon},
 ];
 
 // useClickOutside(sidebar, () => {

@@ -3,7 +3,7 @@
        :style="{ backgroundImage: 'url(https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80)' }">
     <div class="absolute inset-0 bg-black opacity-80"></div>
 
-    <div class="relative w-full max-w-md px-8 py-12 mx-4 bg-white bg-opacity-90 rounded-2xl shadow-xl sm:mx-0">
+    <div class="relative w-full max-w-md px-8 py-12 mx-4 bg-[#f9f9f9] rounded-2xl shadow-xl sm:mx-0">
       <div class="text-center mb-10">
         <h1 class="text-3xl font-bold text-pink-700 mb-2">Welcome Back</h1>
         <p class="text-gray-600">Sign in to your Luxe Beauty account</p>
@@ -13,6 +13,7 @@
         <div>
           <input-field
               v-model="phone"
+              name="phone"
               type="tel"
               placeholder="Phone Number"
               label="Phone Number"
@@ -29,6 +30,7 @@
           <input-field
               v-model="password"
               type="password"
+              name="password"
               placeholder="••••••••"
               input-class="outline outline-gray-200"
           />
@@ -121,7 +123,7 @@ const isLoading = computed(() => {
 const handleLogin = async () => {
   try {
     await authStore.loginThunkAction(phone.value, password.value);
-    router.push('/dashboard');
+    router.push('/users');
   } catch (e: any) {
     console.error(e);
     console.error("big error");

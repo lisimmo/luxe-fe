@@ -12,7 +12,7 @@
     <div class="bg-white shadow overflow-hidden sm:rounded-lg">
       <div class="px-4 py-5 sm:px-6 border-b border-gray-200">
         <div class="flex items-center justify-between">
-          <h3 class="text-lg leading-6 font-medium text-gray-900 not-sm:hidden">User List</h3>
+          <h3 class="text-lg leading-6 font-medium text-gray-900 mobile:hidden">User List</h3>
           <div class="mt-1 max-w-lg w-full">
             <div class="relative">
               <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
